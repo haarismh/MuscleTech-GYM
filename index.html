@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags -->
+  <title>GenZ Gym | Premium Fitness & Health Club</title>
+  <meta name="description"
+    content="Discover premium strength training, personalized coaching, group classes, and nutrition at GenZ Gym. Experience our high-performance facility today.">
+  <meta name="keywords"
+    content="gym, fitness club, personal trainer, strength training, weight loss, workout class, fitness center">
+  <meta name="author" content="GenZ Gym">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Navigation Header -->
+  <header>
+    <div class="container header-container">
+      <a href="#home" class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="m6.5 6.5 11 11M6.5 17.5l11-11M3 21h18M3 3h18" />
+        </svg>
+        GENZ<span>GYM</span>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#calculator" class="nav-link">BMI Calc</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Dual Mode Selector Toggle -->
+      <div class="toggle-container">
+        <button class="toggle-btn active" id="btn-gym-mode" aria-pressed="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 8h1a4 4 0 0 1 0 8h-1M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4Z" />
+            <path d="M6 2v2M10 2v2M14 2v2" />
+          </svg>
+          Gym Site
+        </button>
+        <button class="toggle-btn" id="btn-investor-mode" aria-pressed="false">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <path d="m5 11 7-7 7 7" />
+          </svg>
+          Pitch Deck
+        </button>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle navigation menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="6" x2="20" y2="6" />
+          <line x1="4" y1="18" x2="20" y2="18" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       MAIN GYM WEBSITE LAYOUT
+       ========================================================================== -->
+  <main id="gym-content-wrapper">
+
+    <!-- Hero / Home Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-tag">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            PREMIUM FITNESS EXPERIENCE
+          </div>
+          <h1>Forge Your Peak <span class="glow-gradient">Strength & Focus</span></h1>
+          <p>GenZ Gym brings you state-of-the-art training facilities, expert conditioning coaches, and a
+            performance-driven community built to push physical boundaries.</p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              Get Started Free
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a href="#services" class="btn btn-secondary">Explore Workouts</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <h3 id="stat-members">1,250+</h3>
+              <p>Active Members</p>
+            </div>
+            <div class="stat-item">
+              <h3>24/7</h3>
+              <p>Club Access</p>
+            </div>
+            <div class="stat-item">
+              <h3>15+</h3>
+              <p>Certified Coaches</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-visual-card">
+            <div class="card-overlay-content">
+              <span class="badge-glow">Special Offer</span>
+              <h2>No Joining Fee This Week Only</h2>
+              <p style="color: #fff; margin-bottom: 1.5rem;">Join the elite strength community and unlock full premium
+                benefits, custom nutrition programming, and standard evaluations.</p>
+              <a href="#contact" class="btn btn-primary" style="padding: 0.6rem 1.5rem; font-size: 0.9rem;">Claim
+                Membership</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services / Workouts Section -->
+    <section id="services" class="section-padding" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <span class="tag">What We Offer</span>
+          <h2>Tailored Solutions for Fitness Success</h2>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service Card 1 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+              </svg>
+            </div>
+            <h3>Elite Strength & Iron</h3>
+            <p>Our core facility includes custom racks, massive free weight arrays, and high-performance leverage
+              equipment built for heavy lifting.</p>
+            <ul class="service-features">
+              <li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Olympiad certified bar sets
+              </li>
+              <li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Dumbbells up to 150 lbs
+              </li>
+              <li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Dedicated powerlifting platforms
+              </li>
+            </ul>
+          </div>
+
+          <!-- Service Card 2 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <h3>1-on-1 Coaching</h3>
+            <p>Accelerate your growth with personalized, highly-scientific training routines structured around your
+              biometrics and progression goals.</p>
+            <ul class="service-features">
+              <li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Biometric evaluation weekly
+              </li>
+              <li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Custom programming & form checks
+              </li>
+              <li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Goal accountability check-ins
+              </li>
+            </ul>
+          </div>
+
+          <!-- Service Card 3 -->
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+              </svg>
+            </div>
+            <h3>Conditioning & Group</h3>
+            <p>High-energy HIIT circuit training, heavy bag cardio drills, and dynamic athletic yoga classes that boost
+              endurance and burn fat.</p>
+            <ul class="service-features">
+              <li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                35+ classes scheduled weekly
+              </li>
+              <li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                All-levels athletic training
+              </li>
+              <li>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Hart-rate monitor tracking
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Interactive Pricing Calculator Component -->
+        <div class="pricing-calculator">
+          <div class="calculator-layout">
+            <div class="calc-control">
+              <h3>Pricing Estimator</h3>
+              <p>Select your training duration and package extras to calculate your personalized membership rate
+                instantly.</p>
+
+              <div class="slider-group">
+                <div class="slider-label">
+                  <span>Membership Duration</span>
+                  <span id="label-months">3 Months</span>
+                </div>
+                <input type="range" min="1" max="12" value="3" class="range-slider" id="range-months">
+              </div>
+
+              <div class="slider-group">
+                <div class="slider-label" style="margin-bottom: 1rem;">
+                  <span>Training Tier Option</span>
+                </div>
+                <div class="toggle-group-custom">
+                  <button class="calc-btn-option active" id="btn-tier-basic">Standard Access</button>
+                  <button class="calc-btn-option" id="btn-tier-coach">Coach Premium</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="calc-result">
+              <h4>Estimated Membership Rate</h4>
+              <div class="price-box">
+                <span class="currency">₹</span>
+                <span class="amount" id="calc-price-value">1800</span>
+                <span class="period">/ month</span>
+              </div>
+              <div class="calc-savings" id="calc-savings-value">Save 10% compared to standard monthly rates!</div>
+              <a href="#contact" class="btn btn-primary" style="width: 100%;">Select Membership Tier</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section & Live Pitch Teaser -->
+    <section id="about" class="section-padding">
+      <div class="container about-grid">
+        <div class="about-content">
+          <span class="tag"
+            style="color: var(--accent-cyan); font-weight: 700; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.15em; display: block; margin-bottom: 0.75rem;">Who
+            We Are</span>
+          <h2 style="font-size: 2.75rem; margin-bottom: 1.5rem; line-height: 1.2;">Built on Real Principles, Driven by
+            Results</h2>
+          <p>At GenZ Gym, we believe physical transformation requires structural integrity. We offer no gimmicks, no
+            easy answers. We provide the equipment, the scientific layout, and the coaching standard to help you
+            manifest optimal athletic power.</p>
+
+          <div class="about-features">
+            <div class="about-feature-item">
+              <h4>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+                Elite Standards
+              </h4>
+              <p style="font-size: 0.85rem; margin-top: 0.5rem;">Every barbell, machine, and coach undergoes strict
+                vetting to keep your sessions safe and productive.</p>
+            </div>
+            <div class="about-feature-item">
+              <h4>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+                Full Access 24/7
+              </h4>
+              <p style="font-size: 0.85rem; margin-top: 0.5rem;">Access the club secure biometric entry system at any
+                hour. Train on your calendar, no exceptions.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-visual">
+          <div class="pitch-interactive-teaser">
+            <span class="teaser-badge">Business Pitch Project</span>
+            <h3>Interested in the numbers behind GenZ Gym?</h3>
+            <p>Explore our growth strategy, target market size, digital acquisition metrics, and corporate financial
+              structures in our interactive business deck.</p>
+            <button class="btn btn-secondary" id="btn-trigger-pitch-mode">
+              Launch Live Pitch Deck
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7 7 17 7 17 17" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Health Tools (BMI Calculator) Section -->
+    <section id="calculator" class="section-padding calculator-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="tag">Interactive Fitness Tools</span>
+          <h2>Assess Your Starting Biometrics</h2>
+        </div>
+
+        <div class="bmi-container">
+          <h3 style="font-size: 1.8rem; text-align: center; margin-bottom: 1rem;">Dynamic Body Mass Index Calculator
+          </h3>
+          <p
+            style="text-align: center; margin-bottom: 2.5rem; max-width: 500px; margin-left: auto; margin-right: auto;">
+            Get a quick baseline check of your metric stats. BMI measures body weight relative to height and can guide
+            coaching starting points.</p>
+
+          <div class="bmi-grid">
+            <div class="bmi-inputs">
+              <div class="input-box">
+                <label for="bmi-weight">Weight (kg)</label>
+                <input type="number" id="bmi-weight" placeholder="e.g. 75" min="20" max="250">
+              </div>
+              <div class="input-box">
+                <label for="bmi-height">Height (cm)</label>
+                <input type="number" id="bmi-height" placeholder="e.g. 178" min="100" max="250">
+              </div>
+              <button class="btn btn-primary" id="btn-calculate-bmi" style="margin-top: 1rem;">Calculate
+                Biometrics</button>
+            </div>
+
+            <div class="bmi-results">
+              <h4>Your BMI Score</h4>
+              <div class="bmi-score" id="bmi-score-display">--.-</div>
+              <div class="bmi-status" id="bmi-status-display">Enter Stats</div>
+              <p class="bmi-desc" id="bmi-desc-display">Fill out height and weight details to check calculations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section id="contact" class="section-padding" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header">
+          <span class="tag">Get In Touch</span>
+          <h2>Start Your Free Trial Day Today</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div class="contact-item-details">
+                <h4>Club Location</h4>
+                <p>Near hotel Bliss,Tirupati-517501</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </div>
+              <div class="contact-item-details">
+                <h4>Email & Communications</h4>
+                <p>hawkstar518@gmail.com</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+              </div>
+              <div class="contact-item-details">
+                <h4>Hours of Operation</h4>
+                <p>24/7 Access for VIP Members</p>
+                <p style="color: var(--accent-orange); font-weight: 600;" id="gym-current-hours">Open (Staffed: 6:00 AM
+                  - 10:00 PM)</p>
+              </div>
+            </div>
+
+            <!-- Custom Vector SVG Styled Map -->
+            <div class="map-container" aria-label="Gym Location Map">
+              <div class="map-svg-placeholder">
+                <svg width="100%" height="100%" viewBox="0 0 400 300" style="background:#141720;">
+                  <!-- Styled map elements -->
+                  <rect x="0" y="0" width="400" height="300" fill="#0f1118" />
+                  <path d="M 0,50 L 400,100 M 0,200 L 400,180 M 100,0 L 150,300 M 300,0 L 250,300" stroke="#1d222e"
+                    stroke-width="6" />
+                  <path d="M 0,50 L 400,100 M 0,200 L 400,180 M 100,0 L 150,300 M 300,0 L 250,300" stroke="#ff4e00"
+                    stroke-width="2" stroke-opacity="0.3" />
+
+                  <!-- River or park -->
+                  <path d="M 0,20 C 100,40 250,10 400,30" stroke="#00e5ff" stroke-width="12" fill="none"
+                    opacity="0.15" />
+
+                  <!-- Buildings shapes -->
+                  <rect x="30" y="70" width="40" height="50" fill="#1b202c" rx="4" />
+                  <rect x="200" y="50" width="60" height="40" fill="#1b202c" rx="4" />
+                  <rect x="60" y="150" width="50" height="40" fill="#1b202c" rx="4" />
+                  <rect x="320" y="120" width="50" height="70" fill="#1b202c" rx="4" />
+
+                  <!-- Gym Location Marker Pin -->
+                  <g transform="translate(135, 120)">
+                    <circle cx="0" cy="0" r="18" fill="rgba(255, 78, 0, 0.25)" />
+                    <circle cx="0" cy="0" r="8" fill="#ff4e00" />
+                    <path d="M-8,-15 L0,-30 L8,-15 Z" fill="#ff4e00" />
+                    <text x="14" y="5" fill="#ffffff" font-family="'Outfit', sans-serif" font-weight="700"
+                      font-size="11">GENZ GYM CLUB</text>
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Card -->
+          <div class="contact-form-card">
+            <h3>Request Consultation</h3>
+            <form id="contact-form" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="contact-name">First & Last Name</label>
+                  <input type="text" id="contact-name" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                  <label for="contact-phone">Phone Number</label>
+                  <input type="tel" id="contact-phone" placeholder="(555) 000-0000" required>
+                </div>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 1.5rem;">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" placeholder="john@example.com" required>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 2rem;">
+                <label for="contact-message">Tell Us Your Objectives</label>
+                <textarea id="contact-message"
+                  placeholder="Include your current workout profile, strength targets, or health questions..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Consultation Request</button>
+
+              <div class="form-message" id="form-message-banner"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       INVESTOR / LIVE BUSINESS PITCH DECK LAYOUT (Unified Presentation Mode)
+       ========================================================================== -->
+  <section id="pitch-deck-wrapper" aria-label="Business Presentation Deck">
+    <div class="container deck-container">
+
+      <!-- Slide Control Panel -->
+      <div class="deck-controls">
+        <div>
+          <span style="font-family: var(--font-headings); font-weight: 700; color: var(--accent-cyan);">INVESTOR
+            PRESENTATION</span>
+          <span style="color: var(--text-muted); margin-left: 10px;">|</span>
+          <span style="color: var(--text-muted); font-size: 0.95rem; margin-left: 10px;">GenZ Gym Launch</span>
+        </div>
+
+        <div class="slide-indicators" id="slide-indicators">
+          <div class="slide-dot active" data-slide="0"></div>
+          <div class="slide-dot" data-slide="1"></div>
+          <div class="slide-dot" data-slide="2"></div>
+          <div class="slide-dot" data-slide="3"></div>
+          <div class="slide-dot" data-slide="4"></div>
+          <div class="slide-dot" data-slide="5"></div>
+        </div>
+
+        <div class="slide-nav-buttons">
+          <button class="btn-icon" id="btn-prev-slide" aria-label="Previous Slide">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+          <button class="btn-icon" id="btn-next-slide" aria-label="Next Slide">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Slide Cards Frame -->
+      <div class="slide-viewport">
+
+        <!-- SLIDE 1: Title / Intro -->
+        <div class="pitch-slide active" id="slide-0">
+          <div class="slide-card">
+            <div>
+              <span class="slide-num">Slide 01 // Vision</span>
+              <div class="slide-content">
+                <h2>GenZ Gym: Disruption of the Local Gym Market</h2>
+                <p class="subtitle">A premium hybrid strength club offering scientific coaching, high-efficiency
+                  equipment layouts, and 24/7 digital access built for modern urban centers.</p>
+
+                <div class="slide-grid-2">
+                  <div>
+                    <h4 style="color: var(--accent-cyan); font-size: 1.15rem; margin-bottom: 0.5rem;">Core Problem</h4>
+                    <p style="font-size: 0.95rem;">Budget gyms are overcrowded and lack coaching guidance. High-end
+                      boutique fitness studios are prohibitively expensive and operate on restrictive class schedules.
+                    </p>
+                  </div>
+                  <div>
+                    <h4 style="color: var(--accent-cyan); font-size: 1.15rem; margin-bottom: 0.5rem;">Our Solution</h4>
+                    <p style="font-size: 0.95rem;">A high-density hybrid access model. Premium heavy-duty equipment,
+                      automated smart access, and fractional elite group programming at an accessible cost tier.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="slide-pitch-footer">
+              <span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                </svg>
+                High Margins, Modern Operations
+              </span>
+              <span>Slide 1 of 6</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SLIDE 2: Market Analysis -->
+        <div class="pitch-slide" id="slide-1">
+          <div class="slide-card">
+            <div>
+              <span class="slide-num">Slide 02 // Market Analysis</span>
+              <div class="slide-content">
+                <h2>Exploding Local TAM & High-Value Demographics</h2>
+                <p class="subtitle">Our launch area shows highly concentrated demographic groups matching premium
+                  fitness profiles.</p>
+
+                <div class="slide-grid-2">
+                  <div style="display:flex; flex-direction:column; gap:1rem;">
+                    <div class="slide-metric-card">
+                      <h3>34,000+</h3>
+                      <p>Local Target Market Size (Ages 22-45)</p>
+                    </div>
+                    <div class="slide-metric-card" style="border-left-color: var(--accent-orange);">
+                      <h3>$112,000</h3>
+                      <p>Average Annual household Income in 5-Mile Radius</p>
+                    </div>
+                  </div>
+
+                  <div>
+                    <h4 style="color: var(--accent-cyan); font-size: 1.15rem; margin-bottom: 0.75rem;">Customer Persona
+                      Demands:</h4>
+                    <ul class="slide-points-list">
+                      <li>
+                        <strong>Schedule Flexibility</strong>
+                        24/7 keyless entry allows shifts, early mornings, and late workouts.
+                      </li>
+                      <li>
+                        <strong>Results & Guidance</strong>
+                        Scientific strength progressions replace standard aimless machine routines.
+                      </li>
+                      <li>
+                        <strong>Elite Vibe & Community</strong>
+                        Modern lighting, dark-mode design, clean layouts boost loyalty and customer lifetime value.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="slide-pitch-footer">
+              <span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+                </svg>
+                Highly Targeted Acquisition Campaign
+              </span>
+              <span>Slide 2 of 6</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SLIDE 3: Business Model -->
+        <div class="pitch-slide" id="slide-2">
+          <div class="slide-card">
+            <div>
+              <span class="slide-num">Slide 03 // Business Model</span>
+              <div class="slide-content">
+                <h2>Recurring Subscriptions & Multi-Stream Revenue</h2>
+                <p class="subtitle">GenZ Gym scales revenue rapidly through membership tiers, elite group programming
+                  upsells, and digital coaching subscriptions.</p>
+
+                <div class="slide-grid-2">
+                  <div>
+                    <h4 style="color: var(--accent-cyan); font-size: 1.15rem; margin-bottom: 0.75rem;">Revenue Mix
+                      Simulation</h4>
+                    <ul class="slide-points-list">
+                      <li>
+                        <strong>Basic Access Subscription</strong>
+                        ₹2,000/mo - Standard gym entry & app access (60% member mix)
+                      </li>
+                      <li>
+                        <strong>Coach Premium Tier</strong>
+                        ₹4,999/mo - Standard entry + weekly program reviews (30% member mix)
+                      </li>
+                      <li>
+                        <strong>Corporate Partnerships</strong>
+                        Custom volume tiers for local tech & legal firms (10% mix)
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div>
+                    <h4
+                      style="color: var(--accent-cyan); font-size: 1.15rem; text-align: center; margin-bottom: 0.75rem;">
+                      Projected Monthly Recurring Revenue (MRR)</h4>
+                    <div class="chart-visual-simulation">
+                      <div class="chart-bar-group">
+                        <div class="chart-bar" style="height: 25%;"></div>
+                        <span class="chart-label">Month 3</span>
+                      </div>
+                      <div class="chart-bar-group">
+                        <div class="chart-bar" style="height: 55%;"></div>
+                        <span class="chart-label">Month 6</span>
+                      </div>
+                      <div class="chart-bar-group">
+                        <div class="chart-bar orange" style="height: 95%;"></div>
+                        <span class="chart-label">Month 12</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="slide-pitch-footer">
+              <span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                </svg>
+                Annual Retention Rate Goal: 82%
+              </span>
+              <span>Slide 3 of 6</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SLIDE 4: Marketing & Growth -->
+        <div class="pitch-slide" id="slide-3">
+          <div class="slide-card">
+            <div>
+              <span class="slide-num">Slide 04 // Marketing Strategy</span>
+              <div class="slide-content">
+                <h2>Low-CAC High-Conversion Customer Acquisition</h2>
+                <p class="subtitle">We deploy targeted localized SEO, dynamic social proof campaigns, and strategic lead
+                  magnets to build a robust pre-launch list.</p>
+
+                <div class="slide-grid-2">
+                  <div>
+                    <h4 style="color: var(--accent-cyan); font-size: 1.15rem; margin-bottom: 0.5rem;">Digital Conversion
+                      Funnel</h4>
+                    <p style="font-size: 0.95rem;">Using targeted local Google ads + SEO keywords like "elite personal
+                      training near me", we direct leads to landing pages optimized with social proof and conversion
+                      hooks (like our custom BMI calculator tool).</p>
+                  </div>
+                  <div>
+                    <h4 style="color: var(--accent-cyan); font-size: 1.15rem; margin-bottom: 0.5rem;">Referral Loops
+                    </h4>
+                    <p style="font-size: 0.95rem;">Members receive 1 month free for every successful friend referral,
+                      generating low-cost organic customer acquisition (CAC reduction by 35%).</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="slide-pitch-footer">
+              <span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+                Customer Acquisition Cost (CAC): ~$32
+              </span>
+              <span>Slide 4 of 6</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SLIDE 5: Operations & Tech -->
+        <div class="pitch-slide" id="slide-4">
+          <div class="slide-card">
+            <div>
+              <span class="slide-num">Slide 05 // Operations</span>
+              <div class="slide-content">
+                <h2>Tech-Enabled Gym Infrastructure</h2>
+                <p class="subtitle">Operational efficiency is maximized through IoT integrations, lowering monthly
+                  overhead costs significantly compared to legacy clubs.</p>
+
+                <div class="slide-grid-2">
+                  <div>
+                    <h4 style="color: var(--accent-cyan); font-size: 1.15rem; margin-bottom: 0.75rem;">Technology Matrix
+                    </h4>
+                    <ul class="slide-points-list">
+                      <li>
+                        <strong>IoT Keyless Door System</strong>
+                        Fully automated access logs via member app keys. No front-desk staff required overnight.
+                      </li>
+                      <li>
+                        <strong>Automated Billing & CRM</strong>
+                        Cloud-based lead routing and automatic payment retries minimize accounts receivable friction.
+                      </li>
+                      <li>
+                        <strong>Smart Climate & Power</strong>
+                        IoT thermostats adjust lighting and HVAC depending on active member count in the gym.
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div style="display:flex; flex-direction:column; justify-content:center; gap:1.25rem;">
+                    <div
+                      style="background: rgba(255,255,255,0.02); padding: 1.5rem; border-radius: 8px; border: var(--border-glass);">
+                      <h4 style="color: var(--accent-orange); font-size: 1.1rem; margin-bottom: 0.25rem;">Staffing
+                        Efficiencies</h4>
+                      <p style="font-size: 0.85rem;">Only 2 full-time staff needed for daylight peak hours. All coaches
+                        operate as fractional independent contractors.</p>
+                    </div>
+                    <div
+                      style="background: rgba(255,255,255,0.02); padding: 1.5rem; border-radius: 8px; border: var(--border-glass);">
+                      <h4 style="color: var(--accent-orange); font-size: 1.1rem; margin-bottom: 0.25rem;">Breakeven
+                        Point</h4>
+                      <p style="font-size: 0.85rem;">Operational breakeven at only 380 active basic memberships
+                        (attainable in first 4 months of pre-launch).</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="slide-pitch-footer">
+              <span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                  <line x1="8" y1="21" x2="16" y2="21" />
+                  <line x1="12" y1="17" x2="12" y2="21" />
+                </svg>
+                IoT Smart Club Concept
+              </span>
+              <span>Slide 5 of 6</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SLIDE 6: Financial Ask -->
+        <div class="pitch-slide" id="slide-5">
+          <div class="slide-card">
+            <div>
+              <span class="slide-num">Slide 06 // The Investment</span>
+              <div class="slide-content">
+                <h2>The Investment Request & Launch Timeline</h2>
+                <p class="subtitle">We are raising growth funding to finalize real estate acquisition and purchase key
+                  high-performance hardware lines.</p>
+
+                <div class="slide-grid-2">
+                  <div>
+                    <h4 style="color: var(--accent-cyan); font-size: 1.15rem; margin-bottom: 0.75rem;">Funding
+                      Allocation</h4>
+                    <ul class="slide-points-list">
+                      <li>
+                        <strong>Facility Build-out (50%)</strong>
+                        Premium acoustic walls, floor mats, and dynamic zone lighting.
+                      </li>
+                      <li>
+                        <strong>Strength Hardware Lines (30%)</strong>
+                        Custom racks, plates, barbells, and structural selectors.
+                      </li>
+                      <li>
+                        <strong>Marketing & Pre-sales Launch (20%)</strong>
+                        Digital search ads and hyper-local conversion campaigns.
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div
+                    style="background: rgba(0, 240, 255, 0.03); border: 1px dashed rgba(0, 240, 255, 0.25); border-radius: var(--radius-md); padding: 2.5rem; text-align: center; display: flex; flex-direction: column; justify-content: center;">
+                    <span
+                      style="color: var(--accent-cyan); font-size: 0.9rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; display: block; margin-bottom: 0.5rem;">Target
+                      Raise Amount</span>
+                    <div
+                      style="font-family: var(--font-headings); font-size: 3.5rem; font-weight: 800; color: #fff; margin-bottom: 1rem;">
+                      ₹1,20,00,000</div>
+                    <p style="font-size: 0.9rem; margin-bottom: 1.5rem;">Secures 12% equity stake + preferred quarterly
+                      cash distributions starting in Year 2.</p>
+                    <a href="#contact" class="btn btn-primary" id="btn-pitch-contact-redirect"
+                      style="align-self: center; font-size: 0.9rem; padding: 0.6rem 1.5rem;">Inquire About
+                      Partnership</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="slide-pitch-footer">
+              <span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+                Launch Date: July 2026
+              </span>
+              <span>Slide 6 of 6</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Global Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo" style="display: inline-flex; margin-bottom: 1rem;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="m6.5 6.5 11 11M6.5 17.5l11-11M3 21h18M3 3h18" />
+          </svg>
+          GENZ<span>GYM</span>
+        </a>
+        <p>Premium performance training facilities designed for athletes. We bring high-end strength development
+          equipment and expert training protocols to the local neighborhood.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Twitter/X">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path
+                d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navigation Links</h4>
+        <ul>
+          <li><a href="#home">Home Base</a></li>
+          <li><a href="#services">Our Programs</a></li>
+          <li><a href="#about">About Our Coaches</a></li>
+          <li><a href="#calculator">Biometrics BMI Calculator</a></li>
+          <li><a href="#contact">Hours & Directions</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Corporate Information</h4>
+        <ul>
+          <li><a href="#about" id="footer-btn-pitch-mode">Investor Pitch deck</a></li>
+          <li><a href="#">Security & Access Rules</a></li>
+          <li><a href="#">Membership Agreement</a></li>
+          <li><a href="#">Privacy Protection Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 GenZ Gym Ltd. All rights and trademark registered.</p>
+    </div>
+  </footer>
+
+  <!-- Script Logic -->
+  <script src="app.js"></script>
+</body>
+
+</html>
